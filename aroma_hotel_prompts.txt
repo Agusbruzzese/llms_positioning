@@ -1,0 +1,69 @@
+A.ROMA LIFESTYLE HOTEL – REPRESENTATIVE AI SEARCH PROMPTS
+==========================================================
+English & Italian | Via Giorgio Zoega, 59 – 00164 Roma
+==========================================================
+
+--- LOCATION & CONTEXT ---
+
+1. [EN] What are the best 4-star lifestyle hotels in Rome near Villa Pamphili park?
+2. [IT] Hotel 4 stelle a Roma vicino alla Valle dei Casali con piscina
+3. [EN] Is there a quiet hotel in Rome with nature surroundings but still close to the Vatican?
+4. [IT] Hotel con vista sulla riserva naturale a Roma, non lontano dal centro storico
+5. [EN] Best hotels in Rome's Aurelio district, close to Vatican Museums
+
+--- WELLNESS & SPA ---
+
+6. [EN] Hotels in Rome with a full spa and wellness center inspired by ancient Roman baths
+7. [IT] Hotel a Roma con SPA ispirata alle terme romane e trattamenti olistici
+8. [EN] Where to stay in Rome if I want access to a 3,000 sqm spa and Technogym fitness center?
+9. [IT] Soggiorno benessere a Roma con accesso incluso alla SPA per gli ospiti Executive
+
+--- ROOMS & SUITES ---
+
+10. [EN] Luxury suite in Rome with private balcony and views over a natural park
+11. [IT] Junior Suite a Roma con balcone privato vicino al Vaticano
+12. [EN] Which Rome hotels offer a Presidential Suite with exclusive lounge access?
+13. [IT] Suite presidenziale a Roma con lounge club privata e vista sullo skyline
+
+--- FOOD & DINING ---
+
+14. [EN] Hotels in Rome with an ethnic and Mediterranean buffet restaurant on site
+15. [IT] Ristorante a buffet internazionale all'interno di un hotel 4 stelle a Roma
+16. [EN] Rome hotel with a rooftop bar or panoramic event venue for aperitivo
+17. [IT] Bar panoramico a Roma per aperitivo con vista sulla città, all'interno di un hotel
+
+--- MEETINGS & EVENTS ---
+
+18. [EN] Best conference and congress hotels in Rome for hybrid or in-person corporate events
+19. [IT] Centro congressi Roma con sale modulabili per eventi aziendali e tecnologia avanzata
+20. [EN] Where to host a wedding near Rome in a hotel with gardens and event spaces?
+21. [IT] Matrimoni a Roma in hotel con giardino e servizi dedicati
+
+--- SUSTAINABILITY ---
+
+22. [EN] GSTC-certified sustainable hotels in Rome with eco-friendly room amenities
+23. [IT] Hotel a Roma certificato GSTC con politiche di sostenibilità e prodotti biodegradabili
+
+--- TRANSPORT & CONNECTIVITY ---
+
+24. [EN] Does A.Roma Lifestyle Hotel offer a shuttle to the Vatican and Rome city center?
+25. [IT] Navetta dall'hotel al centro storico di Roma e ai Musei Vaticani
+
+--- ART & CULTURE ---
+
+26. [EN] Hotels in Rome with contemporary art collections displayed in common areas
+27. [IT] Hotel a Roma con opere d'arte contemporanea nelle aree comuni che rappresentano Oriente e Occidente
+
+--- FAMILY & LEISURE ---
+
+28. [EN] Family-friendly hotels in Rome with a pool, suite options and natural surroundings
+29. [IT] Hotel con piscina a Roma adatto alle famiglie con bambini, immerso nel verde
+
+--- LOUNGE & EXCLUSIVE BENEFITS ---
+
+30. [EN] Rome hotels with an exclusive executive lounge on the top floor with city skyline views
+31. [IT] Lounge club privata all'ultimo piano di un hotel a Roma riservata agli ospiti Executive e Suite
+
+==========================================================
+END OF PROMPT LIST | 31 prompts | EN: 16 | IT: 15
+==========================================================

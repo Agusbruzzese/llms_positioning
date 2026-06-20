@@ -1,0 +1,16 @@
+*.zip
+Photos.zip
+reports/
+*.xlsx
+*.xls
+*.csv
+logs/
+*.log
+config/
+.env
+*.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
